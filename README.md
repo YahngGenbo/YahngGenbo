@@ -1,8 +1,8 @@
 # 你好，我是屿见 👋
 
-[博客](https://yujian.click/) · [GitHub](https://github.com/resheep) · [邮箱](mailto:3162422258@qq.com)
+[博客](https://yujian.click/) · [GitHub](https://github.com/YahngGenbo) · [邮箱](mailto:3162422258@qq.com)
 
-我是**屿见**（sheep，[@resheep](https://github.com/resheep)）
+我是**屿见**（sheep，[@YahngGenbo](https://github.com/YahngGenbo)）
 
 ## 技术栈
 
@@ -28,23 +28,35 @@
 ## GitHub 统计
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=resheep&show_icons=true&include_all_commits=true&hide_rank=true&disable_animations=true&locale=cn&hide_border=true&theme=dark_github" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=resheep&show_icons=true&include_all_commits=true&hide_rank=true&disable_animations=true&locale=cn&hide_border=true&theme=light_github" />
-  <img src="https://github-stats-extended.vercel.app/api?username=resheep&show_icons=true&include_all_commits=true&hide_rank=true&disable_animations=true&locale=cn&hide_border=true&theme=light_github" alt="resheep 的 GitHub 统计" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=YahngGenbo&show_icons=true&include_all_commits=true&hide_rank=true&disable_animations=true&locale=cn&hide_border=true&theme=dark_github" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=YahngGenbo&show_icons=true&include_all_commits=true&hide_rank=true&disable_animations=true&locale=cn&hide_border=true&theme=light_github" />
+  <img src="https://github-stats-extended.vercel.app/api?username=YahngGenbo&show_icons=true&include_all_commits=true&hide_rank=true&disable_animations=true&locale=cn&hide_border=true&theme=light_github" alt="YahngGenbo 的 GitHub 统计" />
 </picture>
 
 ## 项目
 
-### [Microros_Mecanum_Base](https://github.com/resheep/microros_mecanum_base)
+<!-- PROJECTS:START -->
+<!-- 本区块由 GitHub Actions 根据仓库信息自动生成，请勿手动修改；调整列表请编辑 .github/projects.json。 -->
 
-基于 ESP32-S3 与 micro-ROS 的四轮麦克纳姆底盘控制器。
+### [microros_mecanum_base](https://github.com/YahngGenbo/microros_mecanum_base)
 
-`ESP32-S3` · `micro-ROS` · `ROS 2 Humble` · `YDLIDAR X2` · `麦克纳姆轮`
+基于 ESP32-S3 与 micro-ROS 的四轮麦克纳姆底盘控制器固件：控制四路电机驱动板并采集 YDLIDAR X2 雷达，接入 ROS 2 Humble。
 
-- **硬件**：ESP32-S3 通过两路串口分别连接四路电机驱动板与 YDLIDAR X2 雷达，发布 `/odom`、`/scan`、`/encoder_data` 等 5 路话题。
-- **控制**：基于 micro-ROS 接入 ROS 2 Humble，订阅 `/cmd_vel` 即可控制底盘，同时保留直通调速与在线调参接口。
-- **安全**：默认超过 500 ms 收不到新指令会自动停车。
-- **文档**：仓库附带一份从接线、标定到 RViz2 排障的完整中文手册。
+`C++` · ⭐ 1 · 最近更新 2026-12-22
+
+### [ros2-grasp-nav-sim](https://github.com/YahngGenbo/ros2-grasp-nav-sim)
+
+月宫仓库分拣机器人：基于 ROS 2 Humble 与 Gazebo 的抓取 · 导航 · 仿真工程，集成 Nav2、MoveIt 2、OpenCV 与本地大模型任务解析。
+
+`Python` · 最近更新 2026-12-22
+
+### [f407-mecanum-firmware](https://github.com/YahngGenbo/f407-mecanum-firmware)
+
+基于 STM32F407VGT6 与 FreeRTOS 的四轮麦克纳姆底盘固件：1 kHz 速度环 + 100 Hz IMU 航向环，支持 UART / CAN。
+
+`C` · 最近更新 2026-12-22
+
+<!-- PROJECTS:END -->
 
 ## 最近在写
 
