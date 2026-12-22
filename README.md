@@ -48,13 +48,13 @@
 
 基于 ROS 2 Humble 与 Gazebo 的抓取 · 导航 · 仿真工程，集成 Nav2、MoveIt 2、OpenCV 与本地大模型任务解析。
 
-`Python` · 最近更新 2026-12-22
+`Python` · ⭐ 1 · 最近更新 2026-12-22
 
 ### [f407-mecanum-firmware](https://github.com/YahngGenbo/f407-mecanum-firmware)
 
 基于 STM32F407VGT6 与 FreeRTOS 的四轮麦克纳姆底盘固件：1 kHz 速度环 + 100 Hz IMU 航向环，支持 UART / CAN。
 
-`C` · 最近更新 2026-12-22
+`C` · ⭐ 1 · 最近更新 2026-12-22
 
 <!-- PROJECTS:END -->
 
