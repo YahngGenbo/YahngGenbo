@@ -1,0 +1,44 @@
+name: Update recent blog posts
+
+on:
+  schedule:
+    # Daily at 09:17 Asia/Shanghai (01:17 UTC)
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/blog.json"
+      - ".github/scripts/update_blog.py"
+      - ".github/workflows/update-blog.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  # Shared with the projects workflow so simultaneous runs never race on git push.
+  group: update-profile-readme
+  cancel-in-progress: false
+
+jobs:
+  update-blog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Sync recent posts from blog
+        run: python3 .github/scripts/update_blog.py
+
+      - name: Commit README changes
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: auto-update recent blog posts"
+          git push
