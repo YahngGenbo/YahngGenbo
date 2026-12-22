@@ -8,14 +8,24 @@
 
 ## 技术栈
 
+**语言**
+
 ![C](https://img.shields.io/badge/C-30363D?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-30363D?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=white)
+
+**嵌入式与机器人**
+
 ![STM32](https://img.shields.io/badge/STM32-30363D?style=flat-square&logo=stmicroelectronics&logoColor=white)
 ![ESP32-S3](https://img.shields.io/badge/ESP32--S3-30363D?style=flat-square&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-30363D?style=flat-square&logo=arduino&logoColor=white)
 ![micro-ROS](https://img.shields.io/badge/micro--ROS-30363D?style=flat-square&logo=ros&logoColor=white)
 ![ROS 2](https://img.shields.io/badge/ROS_2-30363D?style=flat-square&logo=ros&logoColor=white)
+
+**工具**
+
+![Linux](https://img.shields.io/badge/Linux-30363D?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-30363D?style=flat-square&logo=git&logoColor=white)
 
 ## GitHub 统计
 
@@ -23,16 +33,21 @@
 
 ## 精选项目
 
-**[microros_mecanum_base](https://github.com/resheep/microros_mecanum_base)** — 基于 ESP32-S3 与 micro-ROS 的四轮麦克纳姆底盘控制器。
+### [microros_mecanum_base](https://github.com/resheep/microros_mecanum_base)
 
-- 通过 micro-ROS 接入 ROS 2 Humble，订阅 `/cmd_vel` 控制底盘，发布 `/odom`、`/scan`、`/encoder_data` 等 5 路话题。
-- 两路串口分别连接四路电机驱动板与 YDLIDAR X2 雷达；保留直通调速与在线调参接口，默认超过 500 ms 收不到新指令会自动停车。
-- 仓库附带从接线、标定到 RViz2 排障的完整中文手册。
+基于 ESP32-S3 与 micro-ROS 的四轮麦克纳姆底盘控制器。
+
+`ESP32-S3` · `micro-ROS` · `ROS 2 Humble` · `YDLIDAR X2` · `麦克纳姆轮`
+
+- **硬件**：ESP32-S3 通过两路串口分别连接四路电机驱动板与 YDLIDAR X2 雷达，发布 `/odom`、`/scan`、`/encoder_data` 等 5 路话题。
+- **控制**：基于 micro-ROS 接入 ROS 2 Humble，订阅 `/cmd_vel` 即可控制底盘，同时保留直通调速与在线调参接口。
+- **安全**：默认超过 500 ms 收不到新指令会自动停车。
+- **文档**：仓库附带一份从接线、标定到 RViz2 排障的完整中文手册。
 
 ## 最近在写
 
-- `2026-09-08` · [ESP32S3使用micro_ros_arduino实现ROS2通信差速底盘控制](https://yujian.click/2026/09/08/ESP32S3%E4%BD%BF%E7%94%A8micro_ros_arduino%E5%AE%9E%E7%8E%B0ROS2%E9%80%9A%E4%BF%A1%E5%B7%AE%E9%80%9F%E5%BA%95%E7%9B%98%E6%8E%A7%E5%88%B6/)
-- `2026-05-20` · [舵机云台机械结构设计思路](https://yujian.click/2026/05/20/%E8%88%B5%E6%9C%BA%E4%BA%91%E5%8F%B0%E6%9C%BA%E6%A2%B0%E7%BB%93%E6%9E%84%E8%AE%BE%E8%AE%A1%E6%80%9D%E8%B7%AF/)
-- `2026-03-22` · [ROS2 节点 话题 通信与服务基础](https://yujian.click/2026/03/22/ROS2-%E8%8A%82%E7%82%B9-%E8%AF%9D%E9%A2%98-%E9%80%9A%E4%BF%A1%E5%9F%BA%E7%A1%80/)
+- `2026-09-08` · micro-ROS · [ESP32S3使用micro_ros_arduino实现ROS2通信差速底盘控制](https://yujian.click/2026/09/08/ESP32S3%E4%BD%BF%E7%94%A8micro_ros_arduino%E5%AE%9E%E7%8E%B0ROS2%E9%80%9A%E4%BF%A1%E5%B7%AE%E9%80%9F%E5%BA%95%E7%9B%98%E6%8E%A7%E5%88%B6/)
+- `2026-05-20` · 机械设计 · [舵机云台机械结构设计思路](https://yujian.click/2026/05/20/%E8%88%B5%E6%9C%BA%E4%BA%91%E5%8F%B0%E6%9C%BA%E6%A2%B0%E7%BB%93%E6%9E%84%E8%AE%BE%E8%AE%A1%E6%80%9D%E8%B7%AF/)
+- `2026-03-22` · ROS 2 · [ROS2 节点 话题 通信与服务基础](https://yujian.click/2026/03/22/ROS2-%E8%8A%82%E7%82%B9-%E8%AF%9D%E9%A2%98-%E9%80%9A%E4%BF%A1%E5%9F%BA%E7%A1%80/)
 
 更多文章：[博客归档](https://yujian.click/archives/)。
