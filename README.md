@@ -46,7 +46,7 @@
 
 ### [ros2-grasp-nav-sim](https://github.com/YahngGenbo/ros2-grasp-nav-sim)
 
-月宫仓库分拣机器人：基于 ROS 2 Humble 与 Gazebo 的抓取 · 导航 · 仿真工程，集成 Nav2、MoveIt 2、OpenCV 与本地大模型任务解析。
+基于 ROS 2 Humble 与 Gazebo 的抓取 · 导航 · 仿真工程，集成 Nav2、MoveIt 2、OpenCV 与本地大模型任务解析。
 
 `Python` · 最近更新 2026-12-22
 
