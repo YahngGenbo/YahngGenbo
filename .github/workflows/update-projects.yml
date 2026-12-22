@@ -17,8 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  # Shared with the blog workflow so simultaneous runs never race on git push.
-  group: update-profile-readme
+  group: update-profile-projects
   cancel-in-progress: false
 
 jobs:

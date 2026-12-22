@@ -57,18 +57,3 @@
 `C` · ⭐ 1 · 最近更新 2026-12-22
 
 <!-- PROJECTS:END -->
-
-## 最近在写
-
-<!-- BLOG:START -->
-<!-- 本区块由 GitHub Actions 从博客搜索索引自动同步，请勿手动修改；发布新文章后会自动更新。 -->
-
-共 **19 篇**笔记 · 最近更新 **2026-09-08**
-
-- `2026-09-08` · ROS · [ESP32S3使用micro_ros_arduino实现ROS2通信差速底盘控制](https://yujian.click/2026/09/08/ESP32S3%E4%BD%BF%E7%94%A8micro_ros_arduino%E5%AE%9E%E7%8E%B0ROS2%E9%80%9A%E4%BF%A1%E5%B7%AE%E9%80%9F%E5%BA%95%E7%9B%98%E6%8E%A7%E5%88%B6/)
-- `2026-05-20` · 机械设计 · [舵机云台机械结构设计思路](https://yujian.click/2026/05/20/%E8%88%B5%E6%9C%BA%E4%BA%91%E5%8F%B0%E6%9C%BA%E6%A2%B0%E7%BB%93%E6%9E%84%E8%AE%BE%E8%AE%A1%E6%80%9D%E8%B7%AF/)
-- `2026-05-20` · 嵌入式 · [SLAM路径规划初学思路](https://yujian.click/2026/05/20/SLAM%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92%E5%88%9D%E5%AD%A6%E6%80%9D%E8%B7%AF/)
-- `2026-04-20` · 嵌入式 · [基于ROS巡航第一次技术尝试](https://yujian.click/2026/04/20/ROS%E5%B7%A1%E8%88%AA%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%8A%80%E6%9C%AF%E5%B0%9D%E8%AF%95/)
-<!-- BLOG:END -->
-
-更多文章：[博客归档](https://yujian.click/archives/) · [按标签浏览](https://yujian.click/tags/)
