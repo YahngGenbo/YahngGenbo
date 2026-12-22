@@ -1,8 +1,8 @@
-# 你好，我是屿见 👋
+# 你好，我是sheep 👋
 
 [博客](https://yujian.click/) · [GitHub](https://github.com/YahngGenbo) · [邮箱](mailto:3162422258@qq.com)
 
-我是**屿见**（sheep，[@YahngGenbo](https://github.com/YahngGenbo)）
+我是**sheep**（[@YahngGenbo](https://github.com/YahngGenbo)）
 
 ## 技术栈
 
