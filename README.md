@@ -42,18 +42,18 @@
 
 基于 ESP32-S3 与 micro-ROS 的四轮麦克纳姆底盘控制器固件：控制四路电机驱动板并采集 YDLIDAR X2 雷达，接入 ROS 2 Humble。
 
-`C++` · ⭐ 1 · 最近更新 2026-12-22
+`C++` · 最近更新 2026-12-22
 
 ### [ros2-grasp-nav-sim](https://github.com/YahngGenbo/ros2-grasp-nav-sim)
 
 基于 ROS 2 Humble 与 Gazebo 的抓取 · 导航 · 仿真工程，集成 Nav2、MoveIt 2、OpenCV 与本地大模型任务解析。
 
-`Python` · ⭐ 1 · 最近更新 2026-12-22
+`Python` · 最近更新 2026-12-22
 
 ### [f407-mecanum-firmware](https://github.com/YahngGenbo/f407-mecanum-firmware)
 
 基于 STM32F407VGT6 与 FreeRTOS 的四轮麦克纳姆底盘固件：1 kHz 速度环 + 100 Hz IMU 航向环，支持 UART / CAN。
 
-`C` · ⭐ 1 · 最近更新 2026-12-22
+`C` · 最近更新 2026-12-22
 
 <!-- PROJECTS:END -->
