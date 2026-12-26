@@ -38,6 +38,12 @@
 <!-- PROJECTS:START -->
 <!-- 本区块由 GitHub Actions 根据仓库信息自动生成，请勿手动修改；调整列表请编辑 .github/projects.json。 -->
 
+### [rl-forge](https://github.com/YahngGenbo/rl-forge)
+
+从零实现 DQN / PPO / DDPG / TD3 / SAC 的强化学习项目：多随机种子基准、中文算法笔记，以及零依赖 C++17 推理运行时与检查点导出。
+
+`Python` · 最近更新 2026-12-26
+
 ### [microros_mecanum_base](https://github.com/YahngGenbo/microros_mecanum_base)
 
 基于 ESP32-S3 与 micro-ROS 的四轮麦克纳姆底盘控制器固件：控制四路电机驱动板并采集 YDLIDAR X2 雷达，接入 ROS 2 Humble。
